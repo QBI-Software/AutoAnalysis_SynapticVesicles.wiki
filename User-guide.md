@@ -1,5 +1,3 @@
-# User guide
-
 The application consists of several panels for running the automated analysis with minimal user interaction required.
 
 ## Welcome
