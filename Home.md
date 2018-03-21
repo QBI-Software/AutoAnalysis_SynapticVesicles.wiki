@@ -19,4 +19,4 @@ The Mac version is a dmg which can be run once opened or dragged into the Applic
 
 ## User Guide
 
-Information on how to use the application can be found here: [User Guide](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/wiki/userguide)
+Information on how to use the application can be found here: [User Guide](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/wiki/user-guide)
