@@ -2,11 +2,11 @@ The application consists of several panels for running the automated analysis wi
 
 ## Welcome
 
-![Welcome panel](https://github.com/QBI-Software/AutoAnalysis_SV/blob/master/docs/Welcome.PNG)
+![Welcome panel](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/blob/master/docs/Welcome.PNG)
 
 ## Configure
 
-![Config panel](https://github.com/QBI-Software/AutoAnalysis_SV/blob/master/docs/Configpanel.PNG)
+![Config panel](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/blob/master/docs/Configpanel.PNG)
 
 A range of configuration options are available. These are described in the panel but to highlight a few important ones:
 
@@ -18,7 +18,7 @@ A configuration set can be saved by typing a new name in the dropdown and then c
 
 ## Select Files
 
-![Files panel](https://github.com/QBI-Software/AutoAnalysis_SV/blob/master/docs/Filespanel.PNG)
+![Files panel](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/blob/master/docs/Filespanel.PNG)
 
 Select a top level directory containing the required data files, provide a Filename search text if only certain types of files are required (this will search both file path and filenames and can serve as a prefix for the data unless the box is cleared before running the processes), then click **AutoFind**.  In addition, there is the Drag'n'Drop function for individual files. The files are matched to the 'Data Filename' suffix set in the configuration panel. 
 
@@ -33,7 +33,7 @@ There is also an option to group files as set by fields "Group1, Group2" in the 
 
 ## Run Processes
 
-![Process panel](https://github.com/QBI-Software/AutoAnalysis_SV/blob/master/docs/Processpanel.PNG)
+![Process panel](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/blob/master/docs/Processpanel.PNG)
 
 In this application, the processes must be run separately due to dependencies on a manual selection.
 
