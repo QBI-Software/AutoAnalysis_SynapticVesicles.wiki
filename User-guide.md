@@ -2,7 +2,7 @@ The application consists of several panels for running the automated analysis wi
 
 ## Welcome
 
-![Welcome panel](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/blob/master/docs/Welcome.PNG)
+![Welcome panel](https://github.com/QBI-Software/AutoAnalysis_SynapticVesicles/blob/master/docs/Welcomepanel.PNG)
 
 ## Configure
 
